@@ -83,9 +83,13 @@ Expanded the catalog and dashboard workflows with tag filtering, sorting, refres
 
 Added role-based route protection and user analytics, improved forms and layout, introduced Vitest and feature-focused test suites, and migrated feature areas to a more consistent structure.
 
-### Sprint 8 — Current sprint (as of October 22, 2026)
+### Sprint 8 — Trivia, Resend research, and Google Analytics research for implementation
 
 Focus areas include trivia data and filtering, analytics integrations, catalog fixes, dashboard improvements, post and account workflows, and project documentation via typedoc.
+
+## Sprint 9 - Resend, Google Analytics, Bug fixes, and dashboard design
+
+Resend and Google Analytics implementation with the frontend design that reflects the tech stacks used. The dashboard design has been made to be consistent throughout.
 
 ## Developer Instructions
 
