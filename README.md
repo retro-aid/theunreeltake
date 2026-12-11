@@ -83,9 +83,13 @@ Expanded the catalog and dashboard workflows with tag filtering, sorting, refres
 
 Added role-based route protection and user analytics, improved forms and layout, introduced Vitest and feature-focused test suites, and migrated feature areas to a more consistent structure.
 
-### Sprint 8 — Current sprint (as of October 22, 2026)
+### Sprint 8 — Analytics and Emailing Research
 
 Focus areas include trivia data and filtering, analytics integrations, catalog fixes, dashboard improvements, post and account workflows, and project documentation via typedoc.
+
+### Sprint 9 - Final features implementations & polish
+
+Implemented the remaining planned features: analytics & emailing. Fixed numerous bugs and polished to prepare for product delivery
 
 ## Developer Instructions
 
